@@ -1,0 +1,8 @@
+---
+opensearch_tarball_url: >-
+  https://artifacts.opensearch.org/releases/bundle/opensearch/{{ opensearch_version }}/opensearch-{{ opensearch_version }}-linux-x64.tar.gz
+opensearch_dashboards_tarball_url: >-
+  https://artifacts.opensearch.org/releases/bundle/opensearch-dashboards/{{ opensearch_dashboards_version }}/opensearch-dashboards-{{ opensearch_dashboards_version }}-linux-x64.tar.gz
+
+opensearch_service_name: "opensearch"
+opensearch_dashboards_service_name: "opensearch-dashboards"

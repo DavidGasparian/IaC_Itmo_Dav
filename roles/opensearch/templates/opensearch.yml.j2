@@ -1,0 +1,20 @@
+# Управляется Ansible. Не редактировать вручную.
+cluster.name: {{ opensearch_cluster_name }}
+node.name: {{ opensearch_node_name }}
+
+# Режим одного узла — не пытаемся собрать кластер
+discovery.type: single-node
+
+# Сеть
+network.host: {{ opensearch_bind_host }}
+http.port: {{ opensearch_http_port }}
+transport.port: {{ opensearch_transport_port }}
+
+# Пути
+path.data: {{ opensearch_data_dir }}
+path.logs: {{ opensearch_logs_dir }}
+
+# Память
+{% if opensearch_security_disabled %}
+plugins.security.disabled: true
+{% endif %}

@@ -1,0 +1,34 @@
+---
+# Версия OpenSearch и Dashboards
+opensearch_version: "3.8.0"
+opensearch_dashboards_version: "{{ opensearch_version }}"
+
+# Пользователь и группа, от которых работает сервис
+opensearch_user: "opensearch"
+opensearch_group: "opensearch"
+
+# Директории установки
+opensearch_install_dir: "/usr/share/opensearch"
+opensearch_dashboards_install_dir: "/usr/share/opensearch-dashboards"
+opensearch_config_dir: "/etc/opensearch"
+opensearch_dashboards_config_dir: "/etc/opensearch-dashboards"
+opensearch_data_dir: "/var/lib/opensearch"
+opensearch_logs_dir: "/var/log/opensearch"
+
+# Сетевые настройки
+opensearch_http_port: 9200
+opensearch_transport_port: 9300
+opensearch_bind_host: "0.0.0.0"
+opensearch_dashboards_port: 5601
+opensearch_dashboards_bind_host: "0.0.0.0"
+opensearch_dashboards_opensearch_url: "http://localhost:{{ opensearch_http_port }}"
+
+# Память JVM
+opensearch_heap_size: "1g"
+
+# Имя кластера и узла
+opensearch_cluster_name: "opensearch-single-node"
+opensearch_node_name: "os-node-1"
+
+# Отключение security
+opensearch_security_disabled: true

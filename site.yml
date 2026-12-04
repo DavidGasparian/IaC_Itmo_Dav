@@ -1,0 +1,6 @@
+---
+- name: Install and configure OpenSearch single-node
+  hosts: opensearch
+  become: yes
+  roles:
+    - opensearch

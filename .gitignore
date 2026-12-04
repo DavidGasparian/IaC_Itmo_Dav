@@ -1,0 +1,6 @@
+*.retry
+.vault_pass
+vault_pass.txt
+.ansible/
+molecule/*/.molecule/
+__pycache__/

@@ -1,0 +1,18 @@
+[Unit]
+Description=OpenSearch
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User={{ opensearch_user }}
+Group={{ opensearch_group }}
+Environment=OPENSEARCH_HOME={{ opensearch_install_dir }}
+Environment=OPENSEARCH_PATH_CONF={{ opensearch_config_dir }}
+ExecStart={{ opensearch_install_dir }}/bin/opensearch
+Restart=on-failure
+LimitNOFILE=65536
+LimitMEMLOCK=infinity
+
+[Install]
+WantedBy=multi-user.target
